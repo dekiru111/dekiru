@@ -1,1 +1,1 @@
-pls check my [strawpage](https://dekiru111.straw.page)
+my [strawpage](https://dekiru111.straw.page)!!!
